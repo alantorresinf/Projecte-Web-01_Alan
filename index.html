@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Full d'estils i icon de la pestanya -->
+<link rel="stylesheet" href="css/estil.css">
+<title>OpenBao</title>
+<link rel="icon" type="image/x-icon" href="images/favicon.svg">
+</head>
+<body>
+
+<!-- Capçalera -->
+<div class="cap">
+  <div class="logo-container">
+    <a href="index.html" class="github-link"><img src="images/logo-black.svg" alt="OpenBao Logo" width="75px">OpenBao</a>
+  </div>
+  <a href="https://github.com/openbao/openbao" target="_blank" class="github-link">GitHub</a>
+</div>
+
+<!-- menú -->
+<div style="overflow:auto">
+  <div class="menu">
+    <a href="index.html" class="active">OpenBao</a>
+    <a href="blog.html">Blog</a>
+    <a href="ecosystem.html">Ecosystem</a>
+    <a href="docs.html">Docs</a>
+  </div>
+
+<!-- Cos principal -->
+  <div class="main">
+    <img src="images/lf-horizontal-color.png" alt="The Linux Foundation Projects">
+    <h2>Manage, store, and distribute sensitive data with OpenBao</h2>
+    <p>OpenBao is an open source, community-driven secrets manager and fork of Vault managed by the Linux Foundation's OpenSSF.</p>
+    <!-- Botons principals -->
+    <p>
+      <a href="https://openbao.org/docs/what-is-openbao/" class="boto-secundari">What is OpenBao?</a>
+      <a href="https://openbao.org/docs/install/" class="boto-principal">Try it out!</a>
+    </p>
+  </div>
+
+
+<!-- Columna dreta -->
+  <div class="right">
+    <h2>Use cases</h2>
+    <p>Secure Secret Storage</p>
+    <p>Dynamic Secrets</p>
+    <p>Data Encryption</p>
+    <p>Identity based access</p>
+    <p>Leasing and Renewal</p>
+    <p>Revocation</p>
+  </div>
+</div>
+
+
+<!-- Cartes -->
+ <div class="contenidor-cartes">
+  <div class="carta">
+    <h3>Secure Secret Storage</h3>
+    <p>Arbitrary key/value secrets can be stored in OpenBao. OpenBao encrypts these secrets prior to writing them to persistent storage, so gaining access to the raw storage is not enough to access your secrets.</p>
+  </div>
+
+  <div class="carta">
+    <h3>Dynamic Secrets</h3>
+    <p>OpenBao can generate secrets on-demand for some systems, such as Kubernetes or SQL databases. After creating these dynamic secrets, OpenBao will also automatically revoke them after the lease is up.</p>
+  </div>
+
+  <div class="carta">
+    <h3>Data Encryption</h3>
+    <p>OpenBao provides encryption as a service with centralized key management to simplify encrypting data in transit and stored across clouds and datacenters.</p>
+  </div>
+
+  <div class="carta">
+    <h3>Identity based access</h3>
+    <p>Organizations need a way to manage identity sprawl with the use of different clouds, services, and systems. OpenBao solves this challenge by using a unified ACL system to broker access to systems and secrets and merges identities across providers.</p>
+  </div>
+
+  <div class="carta">
+    <h3>Leasing and Renewal</h3>
+    <p>All secrets in OpenBao have a lease associated with them. At the end of the lease, OpenBao will automatically revoke that secret. Clients are able to renew leases via built-in renew APIs.</p>
+  </div>
+
+  <div class="carta">
+    <h3>Revocation</h3>
+    <p>OpenBao has built-in support for secret revocation. OpenBao can revoke not only single secrets, but a tree of secrets, for example all secrets read by a specific user, or all secrets of a particular type.</p>
+  </div>
+</div>
+
+
+<!-- Peu de pàgina -->
+<div class="peu">
+    <p>
+        Copyright © 2026 Alan Torres Menacho<br>
+        For web site terms of use, trademark policy and other project policies please see <a href="https://lfprojects.org" target="_blank">lfprojects.org</a>.<br>
+        OpenBao is a <a href="https://openssf.org/projects/openbao/" target="_blank">Sandbox project at <img src="images/openssf-logo.svg" alt="OpenSSF Logo" width="90px"></a>.
+    </p>
+
+    <!-- Xarxes socials -->
+    <p>
+        Follow us on social media:<br>
+        <a href="https://linkedin.com/company/openbao" target="_blank">LinkedIn</a> | 
+        <a href="https://bsky.app/profile/openbao-official.bsky.social" target="_blank">Bluesky</a> | 
+        <a href="https://www.youtube.com/@OpenBao" target="_blank">YouTube</a> | 
+        <a href="https://www.instagram.com/openbao.official/" target="_blank">Instagram</a> | 
+        <a href="https://www.threads.com/@openbao.official" target="_blank">Threads</a> | 
+        <a href="https://github.com/openbao/openbao" target="_blank">GitHub</a>
+    </p>
+
+    <!-- Enllaços del menú inferior -->
+    <p>
+        <a href="index.html">OpenBao</a> | 
+        <a href="blog.html">Blog</a> | 
+        <a href="ecosystem.html">Ecosystem</a> | 
+        <a href="docs.html">Docs</a>
+    </p>
+</div>
+
+</body>
+</html>

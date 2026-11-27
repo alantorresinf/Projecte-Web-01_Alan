@@ -1,0 +1,236 @@
+/* Estils generals */
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  color: #000000;
+  margin: 0;
+}
+
+/* Capçalera */
+.cap {
+  background-color: rgb(255, 255, 255);
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.github-link {
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.github-link:hover {
+  color: #376b5d;
+}
+
+/* Menú de navegació */
+.menu {
+  float: left;
+  width: 19%;
+  text-align: center;
+  margin-left: 1%;
+}
+
+.menu a {
+  background-color: #e5e5e5;
+  padding: 8px;
+  margin-top: 7px;
+  display: block;
+  width: 100%;
+  color: black;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  background-color: #d5d5d5;
+}
+
+.menu a.active {
+  background-color: #376b5d;
+  color: white;
+}
+
+/* Contingut principal */
+.main {
+  float: left;
+  background-color: #376b5d;
+  margin-top: 7px;
+  width: 60%;
+  padding: 0 20px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.main h2, .main h3, .main p {
+  color: #ffffff;
+}
+
+.main img {
+  width: 55%;
+  margin-top: 40px;
+}
+
+.main .imatge-blog {
+  width: 60%;
+  margin-top: 20px;
+}
+
+/* Botons de la capçalera principal */
+.boto-secundari {
+  background-color: #ffffff;
+  color: #000000;
+  padding: 10px 18px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+  margin: 5px;
+  display: inline-block;
+}
+
+.boto-secundari:hover {
+  background-color: #e5e5e5;
+}
+
+.boto-principal {
+  background-color: #e3a935;
+  color: #000000;
+  padding: 10px 18px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+  margin: 5px;
+  display: inline-block;
+}
+
+.boto-principal:hover {
+  background-color: #c99327;
+}
+
+/* Columna dreta */
+.right {
+  background-color: #e5e5e5;
+  float: left;
+  width: 19%;
+  margin-right: 1%;
+  padding: 15px;
+  margin-top: 7px;
+  text-align: center;
+}
+
+/* Cartes */
+.contenidor-cartes {
+  overflow: auto;
+  margin-top: 10px;
+}
+
+.carta {
+  float: left;
+  width: 31.3%;
+  height: 190px;
+  margin: 1%;
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+  padding: 15px;
+  text-align: left;
+}
+
+.carta h3 {
+  margin-top: 0;
+  color: #000000;
+}
+
+.carta p {
+  color: #333333;
+  font-size: 14px;
+}
+
+/* Taula */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  color: #000000;
+  margin: 15px 0;
+}
+
+th, td {
+  border: 1px solid #cccccc;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: #e5e5e5;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+/* Contingut del blog */
+.contingut-blog {
+  margin: 15px 1%;
+  text-align: center;
+}
+
+/* Contingut de documentació */
+.contingut-docs {
+  margin: 15px 1%;
+  text-align: center;
+}
+
+/* Peu de pàgina */
+.peu {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: #333333; 
+  background-color: #f8f9fa; 
+  text-align: center;
+  padding: 40px 20px; 
+  margin-top: 7px;
+  font-size: 15px;
+  clear: both;
+}
+
+.peu a {
+  color: #127983;
+  text-decoration: none; 
+}
+
+.peu a:hover {
+  text-decoration: underline; 
+}
+
+.peu img {
+  vertical-align: middle;
+  margin-left: 5px; 
+}
+
+/* Adaptació per a mòbil */
+@media only screen and (max-width: 620px) {
+  .menu, .right, .carta {
+    width: 98%;
+    margin-left: 1%;
+    margin-right: 1%;
+  }
+
+  .main {
+    width: 100%;
+  }
+
+  .main .imatge-blog {
+    width: 95%;
+  }
+}
